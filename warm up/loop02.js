@@ -47,29 +47,25 @@ console.log(negativenumbers)
 
 
 // let arr = [ 87, 34, 21, 32, 542, 24];
-
 // let res = largestnumber(arr)
-
 // console.log(res);
 
 
 
-// withouty sortingh
-// function largestelement(arr){
-//  let largest = -Infinity;
-//  for(let i=0; i<arr.length; i++){
-//     if(arr[i]>largest){
-//         largest = arr[i];
-//     }
-//  }
+// without sortingh
+function largestelement(arr){
+ let largest = -Infinity;
+ for(let i=0; i<arr.length; i++){
+    if(arr[i]>largest){
+        largest = arr[i];
+    }
+ }
+ return largest;
+}
 
-//  return largest;
-// }
-
-// let arr = [ 87, 34, 21, 32, 542, 24];
-
-// let res = largestelement(arr);
-// console.log(res);
+let arr = [ 87, 34, 21, 32, 542, 24];
+let res = largestelement(arr);
+console.log(res);
 
 
 // find the smallest element?
