@@ -16,7 +16,7 @@ function print(n) {
     if(n>x) return;
     console.log(n);
     print(++n);  // n = n-1
-                 // print(n);
+                 
 }
 let a = 1;
 print(a);
